@@ -189,7 +189,7 @@ function AssetSettings({ asset, onChange, onClose }: { asset: AssetSummary; onCh
   );
 }
 
-function AssetHeader({ asset, onChange }: { asset: AssetSummary; onChange: () => void }) {
+export function AssetHeader({ asset, onChange }: { asset: AssetSummary; onChange: () => void }) {
   const { busy, error, run } = useAction();
   const [settings, setSettings] = useState(false);
   const rebuild = useAction();
